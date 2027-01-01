@@ -2,7 +2,7 @@
 
 Paste a client's message and get a project brief that shows what they said, what is vague and what is missing. Nothing is marked Confirmed unless the client's exact words are in the message.
 
-Team MNNITBugs, MNNIT Allahabad.
+Team MNNITBugs, MNNIT Allahabad: Astha Jaiswal and Vaishnavi Tiwari.
 
 ## Run it
 
