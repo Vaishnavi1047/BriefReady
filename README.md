@@ -4,6 +4,8 @@ Paste a client's message and get a project brief that shows what they said, what
 
 Team MNNITBugs, MNNIT Allahabad: Astha Jaiswal and Vaishnavi Tiwari.
 
+Live app: [briefready-y799.onrender.com](https://briefready-y799.onrender.com/)
+
 ## Run it
 
 You need Node 20.9 or newer.
