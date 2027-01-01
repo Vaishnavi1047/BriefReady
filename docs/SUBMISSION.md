@@ -102,8 +102,10 @@ The first-run figures are the honest ones, because we fixed the rules after seei
 
 | Member | What they did |
 | --- | --- |
-| [Vaishnavi] | [fill in] |
-| [Yash] | [fill in] |
+| Astha Jaiswal | Collaborated across the user interface, review and brief workflows, API/rules integration, tests, and documentation. |
+| Vaishnavi Tiwari | Collaborated across the user interface, review and brief workflows, API/rules integration, tests, and documentation. |
+
+Both members contributed across the project; the work was collaborative rather than split into exclusive code ownership.
 
 ## Disclosure
 
