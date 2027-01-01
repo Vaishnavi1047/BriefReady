@@ -4,11 +4,11 @@ Fill in everything in [square brackets] before you submit.
 
 ## 1. Final working project link
 
-[Vercel link]
+[[Vercel link]](https://briefready-y799.onrender.com/)
 
 ## 2. Final source-code repository
 
-[GitHub link]
+[[GitHub link]](https://github.com/Vaishnavi1047/BriefReady)
 
 ## 3. Final product PDF
 
