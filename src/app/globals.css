@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Figtree Variable", system-ui, sans-serif;
+  --color-ink: #1f2d2f;
+  --color-soft: #566a6c;
+  --color-line: #cfe3e3;
+  --color-mint: #e9f6f6;
+  --color-teal: #22696a;
+  --color-deep: #17383b;
+  --color-rust: #9a480c;
+  --color-sand: #fdeedd;
+  --color-plum: #5b4a8a;
+  --color-lilac: #efecf8;
+}
+
+@layer base {
+  body {
+    color: var(--color-ink);
+    background: #fff;
+  }
+
+  :focus-visible {
+    outline: 3px solid #f0a05a;
+    outline-offset: 2px;
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+}

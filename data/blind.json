@@ -1,0 +1,401 @@
+[
+  {
+    "id": 1,
+    "kind": "blind",
+    "text": "Hello, our temple trust would like a website. Devotees should be able to book pujas and give donations online. Festival photos will be shared by our committee. Ready by 2 April 2027.",
+    "stated": [
+      {
+        "field": "project",
+        "status": "confirmed",
+        "phrase": "website"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "book pujas"
+      },
+      {
+        "field": "payment",
+        "status": "confirmed",
+        "phrase": "donations online"
+      },
+      {
+        "field": "content",
+        "status": "confirmed",
+        "phrase": "photos will be shared"
+      },
+      {
+        "field": "deadline",
+        "status": "confirmed",
+        "phrase": "2 April 2027"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "kind": "blind",
+    "text": "Want to sell homemade pickles online. 12 products, prices, delivery areas, order on WhatsApp. Spend upto 18,000 rupees.",
+    "stated": [
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "delivery areas"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "order on WhatsApp"
+      },
+      {
+        "field": "budget",
+        "status": "confirmed",
+        "phrase": "18,000 rupees"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "prices"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "kind": "blind",
+    "text": "Design a site for our robotics club. Team members, past projects, a join form. Give it a futuristic feel. We need it fast.",
+    "stated": [
+      {
+        "field": "project",
+        "status": "confirmed",
+        "phrase": "site for our robotics club"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "Team members"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "past projects"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "join form"
+      },
+      {
+        "field": "style",
+        "status": "unclear",
+        "phrase": "futuristic"
+      },
+      {
+        "field": "deadline",
+        "status": "unclear",
+        "phrase": "fast"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "kind": "blind",
+    "text": "Need helpdesk tool for our hostel. Students raise a complaint, warden assigns it, everybody gets an update by SMS. 2 months time.",
+    "stated": [
+      {
+        "field": "project",
+        "status": "confirmed",
+        "phrase": "helpdesk tool"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "raise a complaint"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "assigns it"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "SMS"
+      },
+      {
+        "field": "deadline",
+        "status": "unclear",
+        "phrase": "2 months"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "kind": "blind",
+    "text": "Hi! I'm a tattoo artist. I'd like a one page site with my best work, prices and a way to request a slot. Dark background.",
+    "stated": [
+      {
+        "field": "project",
+        "status": "confirmed",
+        "phrase": "site"
+      },
+      {
+        "field": "pages",
+        "status": "confirmed",
+        "phrase": "one page"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "best work"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "prices"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "request a slot"
+      },
+      {
+        "field": "style",
+        "status": "confirmed",
+        "phrase": "Dark background"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "kind": "blind",
+    "text": "Quotation required for hospital website revamp. 20 pages, bilingual (English/Kannada), doctor profiles, emergency number on every page. Tender closes 18 January 2027.",
+    "stated": [
+      {
+        "field": "project",
+        "status": "confirmed",
+        "phrase": "hospital website"
+      },
+      {
+        "field": "pages",
+        "status": "confirmed",
+        "phrase": "20 pages"
+      },
+      {
+        "field": "tech",
+        "status": "confirmed",
+        "phrase": "bilingual"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "doctor profiles"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "emergency number"
+      },
+      {
+        "field": "deadline",
+        "status": "confirmed",
+        "phrase": "18 January 2027"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "kind": "blind",
+    "text": "Yaar ek app banana hai jisme log apna khaana order kare aur live location dekhe. Paise kam hai. 15 Feb tak de do.",
+    "stated": [
+      {
+        "field": "project",
+        "status": "confirmed",
+        "phrase": "app"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "khaana order"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "live location"
+      },
+      {
+        "field": "budget",
+        "status": "unclear",
+        "phrase": "kam"
+      },
+      {
+        "field": "deadline",
+        "status": "confirmed",
+        "phrase": "15 Feb"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "kind": "blind",
+    "text": "Can your team take over our half built website? Login is broken and the cart is not saving. We want it finished, not redesigned. Max spend is $1,200.",
+    "stated": [
+      {
+        "field": "project",
+        "status": "confirmed",
+        "phrase": "website"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "Login"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "cart"
+      },
+      {
+        "field": "budget",
+        "status": "confirmed",
+        "phrase": "$1,200"
+      },
+      {
+        "field": "exclusions",
+        "status": "confirmed",
+        "phrase": "not redesigned"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "kind": "blind",
+    "text": "Website for tiles showroom. Show catalogue with sizes, room preview and dealer locator. Brochure PDF is attached. Owner Mr Shah must approve.",
+    "stated": [
+      {
+        "field": "project",
+        "status": "confirmed",
+        "phrase": "Website for tiles showroom"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "catalogue"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "room preview"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "dealer locator"
+      },
+      {
+        "field": "content",
+        "status": "confirmed",
+        "phrase": "Brochure PDF is attached"
+      },
+      {
+        "field": "approval",
+        "status": "confirmed",
+        "phrase": "must approve"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "kind": "blind",
+    "text": "We'd like a simple tool to track office lunch orders. No login. People type their name and choose a meal. Nothing to pay online.",
+    "stated": [
+      {
+        "field": "style",
+        "status": "unclear",
+        "phrase": "simple"
+      },
+      {
+        "field": "exclusions",
+        "status": "confirmed",
+        "phrase": "No login"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "type their name"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "choose a meal"
+      },
+      {
+        "field": "project",
+        "status": "confirmed",
+        "phrase": "tool"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "kind": "blind",
+    "text": "Personal site please: about me, speaking topics, press mentions, contact. Under 10k. I have a domain already.",
+    "stated": [
+      {
+        "field": "project",
+        "status": "confirmed",
+        "phrase": "Personal site"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "speaking topics"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "press mentions"
+      },
+      {
+        "field": "budget",
+        "status": "confirmed",
+        "phrase": "10k"
+      },
+      {
+        "field": "hosting",
+        "status": "confirmed",
+        "phrase": "have a domain"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "kind": "blind",
+    "text": "My son's birthday invite page with RSVP, map and photos. Party is on 30th January 2027. Something cute.",
+    "stated": [
+      {
+        "field": "project",
+        "status": "confirmed",
+        "phrase": "invite page"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "RSVP"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "map"
+      },
+      {
+        "field": "deadline",
+        "status": "confirmed",
+        "phrase": "30th January 2027"
+      },
+      {
+        "field": "style",
+        "status": "unclear",
+        "phrase": "cute"
+      }
+    ]
+  }
+]

@@ -1,0 +1,477 @@
+[
+  {
+    "id": 1,
+    "kind": "unseen",
+    "text": "Good morning. Our bookshop needs a website where readers can reserve books and see upcoming author events. Budget is 35k max. We'd like it ready by 25 March 2027.",
+    "stated": [
+      {
+        "field": "project",
+        "status": "confirmed",
+        "phrase": "website"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "reserve books"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "author events"
+      },
+      {
+        "field": "budget",
+        "status": "confirmed",
+        "phrase": "35k"
+      },
+      {
+        "field": "deadline",
+        "status": "confirmed",
+        "phrase": "25 March 2027"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "kind": "unseen",
+    "text": "Hi team, pls make a site for my tuition classes. Parents should see attendance and fee status. 5-6 pages. My wife will type the content.",
+    "stated": [
+      {
+        "field": "project",
+        "status": "confirmed",
+        "phrase": "site for my tuition classes"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "attendance"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "fee status"
+      },
+      {
+        "field": "pages",
+        "status": "unclear",
+        "phrase": "5-6 pages"
+      },
+      {
+        "field": "content",
+        "status": "confirmed",
+        "phrase": "My wife will type the content"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "kind": "unseen",
+    "text": "We're opening a salon in Pune and need something online before the opening. Price list, staff profiles and a way to call us directly.",
+    "stated": [
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "Price list"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "staff profiles"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "call us"
+      },
+      {
+        "field": "deadline",
+        "status": "unclear",
+        "phrase": "before the opening"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "kind": "unseen",
+    "text": "Need an app for my delivery boys to mark orders as delivered. Android only. Budget 1.5 lakh.",
+    "stated": [
+      {
+        "field": "project",
+        "status": "confirmed",
+        "phrase": "app for my delivery boys"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "mark orders as delivered"
+      },
+      {
+        "field": "tech",
+        "status": "confirmed",
+        "phrase": "Android"
+      },
+      {
+        "field": "budget",
+        "status": "confirmed",
+        "phrase": "1.5 lakh"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "kind": "unseen",
+    "text": "Please build a recipe website with ratings, print button and dark mode. I will supply recipes in Word files. Finish by 14-02-2027.",
+    "stated": [
+      {
+        "field": "project",
+        "status": "confirmed",
+        "phrase": "recipe website"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "ratings"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "print button"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "dark mode"
+      },
+      {
+        "field": "content",
+        "status": "confirmed",
+        "phrase": "I will supply recipes"
+      },
+      {
+        "field": "deadline",
+        "status": "confirmed",
+        "phrase": "14-02-2027"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "kind": "unseen",
+    "text": "Website needed for car rental business. Customers pick dates, see available cars and pay a deposit. Must look trustworthy.",
+    "stated": [
+      {
+        "field": "project",
+        "status": "confirmed",
+        "phrase": "Website"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "pick dates"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "available cars"
+      },
+      {
+        "field": "payment",
+        "status": "confirmed",
+        "phrase": "pay a deposit"
+      },
+      {
+        "field": "style",
+        "status": "unclear",
+        "phrase": "trustworthy"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "kind": "unseen",
+    "text": "Bhaiya mere coaching ka website banana hai, fees online jama ho sake, aur time table dikhe. Budget 20 hazaar.",
+    "stated": [
+      {
+        "field": "project",
+        "status": "confirmed",
+        "phrase": "website"
+      },
+      {
+        "field": "payment",
+        "status": "confirmed",
+        "phrase": "fees online"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "time table"
+      },
+      {
+        "field": "budget",
+        "status": "confirmed",
+        "phrase": "20 hazaar"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "kind": "unseen",
+    "text": "I run a small farm. I want to show our produce, prices and a map to reach us. Four pages should be enough. No online selling.",
+    "stated": [
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "produce"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "map"
+      },
+      {
+        "field": "pages",
+        "status": "confirmed",
+        "phrase": "Four pages"
+      },
+      {
+        "field": "exclusions",
+        "status": "confirmed",
+        "phrase": "No online selling"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "kind": "unseen",
+    "text": "Could you create an event microsite? Agenda, sponsors, registration. The marketing team signs off on everything. Live by 9 Feb.",
+    "stated": [
+      {
+        "field": "project",
+        "status": "confirmed",
+        "phrase": "microsite"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "Agenda"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "sponsors"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "registration"
+      },
+      {
+        "field": "approval",
+        "status": "confirmed",
+        "phrase": "signs off"
+      },
+      {
+        "field": "deadline",
+        "status": "confirmed",
+        "phrase": "9 Feb"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "kind": "unseen",
+    "text": "Looking for a clean, elegant site for my architecture firm. Project gallery, team page, contact. Hosting is with GoDaddy.",
+    "stated": [
+      {
+        "field": "project",
+        "status": "confirmed",
+        "phrase": "site for my architecture firm"
+      },
+      {
+        "field": "style",
+        "status": "unclear",
+        "phrase": "clean"
+      },
+      {
+        "field": "style",
+        "status": "unclear",
+        "phrase": "elegant"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "gallery"
+      },
+      {
+        "field": "hosting",
+        "status": "confirmed",
+        "phrase": "GoDaddy"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "kind": "unseen",
+    "text": "We need our old PHP site moved to WordPress. 12 pages. Keep all links working. Budget to be discussed.",
+    "stated": [
+      {
+        "field": "tech",
+        "status": "confirmed",
+        "phrase": "WordPress"
+      },
+      {
+        "field": "pages",
+        "status": "confirmed",
+        "phrase": "12 pages"
+      },
+      {
+        "field": "project",
+        "status": "confirmed",
+        "phrase": "site"
+      },
+      {
+        "field": "budget",
+        "status": "unclear",
+        "phrase": "to be discussed"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "kind": "unseen",
+    "text": "Online gift shop, please. Same day delivery option, gift wrapping, order history and invoices by email. Target launch: 1st April 2027.",
+    "stated": [
+      {
+        "field": "project",
+        "status": "confirmed",
+        "phrase": "gift shop"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "Same day delivery"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "gift wrapping"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "order history"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "invoices"
+      },
+      {
+        "field": "deadline",
+        "status": "confirmed",
+        "phrase": "1st April 2027"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "kind": "unseen",
+    "text": "Make website for my dance academy, should be colourful. Videos of our shows, batches and timing, trial class booking. Urgent.",
+    "stated": [
+      {
+        "field": "project",
+        "status": "confirmed",
+        "phrase": "website for my dance academy"
+      },
+      {
+        "field": "style",
+        "status": "unclear",
+        "phrase": "colourful"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "Videos"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "batches and timing"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "class booking"
+      },
+      {
+        "field": "deadline",
+        "status": "unclear",
+        "phrase": "Urgent"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "kind": "unseen",
+    "text": "Hi, a one-page site to collect signatures for a petition. Needs to show the live count. Free hosting is fine. Needed within 3 days.",
+    "stated": [
+      {
+        "field": "project",
+        "status": "confirmed",
+        "phrase": "site"
+      },
+      {
+        "field": "pages",
+        "status": "confirmed",
+        "phrase": "one-page"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "collect signatures"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "live count"
+      },
+      {
+        "field": "hosting",
+        "status": "confirmed",
+        "phrase": "Free hosting"
+      },
+      {
+        "field": "deadline",
+        "status": "unclear",
+        "phrase": "within 3 days"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "kind": "unseen",
+    "text": "Our clinic site is slow and looks dated. Fix speed, add doctor search and patient portal login. You'll get logo and pictures from Meera.",
+    "stated": [
+      {
+        "field": "project",
+        "status": "confirmed",
+        "phrase": "clinic site"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "doctor search"
+      },
+      {
+        "field": "features",
+        "status": "confirmed",
+        "phrase": "login"
+      },
+      {
+        "field": "content",
+        "status": "confirmed",
+        "phrase": "logo and pictures from Meera"
+      }
+    ]
+  }
+]
